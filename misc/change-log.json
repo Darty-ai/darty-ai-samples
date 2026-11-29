@@ -11,6 +11,42 @@
   },
   "version-history": [
     {
+      "version": "2.6.1",
+      "date": "2026-11-30",
+      "ai_versions": [
+        2025,
+        2026,
+        2027
+      ],
+      "ai_versions_numbers": [
+        29,
+        30,
+        31
+      ],
+      "released": false,
+      "public": false,
+      "important": false,
+      "localizations": {
+        "en": {
+          "title": "Darty-Ai 2.6.1 — Barcode captions and more reliable fitting",
+          "changes": [
+            "- **Barcode captions**: Apply format-specific font and printed-height defaults after fitting. Preserve readable letter proportions and keep captions clear of the bars when a placeholder is rotated.",
+            "- **Italian Code 32**: Use the OCR A caption profile, center the numeric digits independently of the A prefix, or align the first digit with the start of the bars so A sits before them.",
+            "- **HRT Offset**: Move a caption along the barcode’s reading direction using measurements such as 1mm or -0.5mm. The tooltip explains the direction; EAN/UPC retains its standard digit positions.",
+            "- **Consistent barcode generation**: The Barcode tool and worksheet rows use the same native renderer and caption settings. GS1 Code 128 uses the GS1 encoder.",
+            "- **Useful overflow warnings**: Wait until a complete worksheet row has finished replacing, styling, and fitting text before reporting remaining overflow. Check live text before outlining so outlining cannot hide lost characters.",
+            "- **Table artwork fitting**: Fit attachments to the visible edges of horizontal or vertical divider strokes when preview bounds are enabled. This keeps pointed artwork clear of rules without flattening its corners.",
+            "- **Safer table edits**: Rejected divider or merge edits preserve existing artwork and Redo history, including rotated tables.",
+            "- **Panel text editing**: Restore the native right-click menu for copying panel text and pasting into editable fields in Main and Tables.",
+            "- **Localization**: Add translations for the new barcode caption controls and missing worksheet property labels in German, Dutch, French, Spanish, and Italian."
+          ],
+          "breakingChanges": [],
+          "notes": "English review draft. Mac and Windows installers are being prepared; download links and publication will follow qualification and review. Automatic caption defaults do not replace verification of the final printed barcode.",
+          "type": "fix, improvement"
+        }
+      }
+    },
+    {
       "version": "2.6.0",
       "date": "2026-11-25",
       "ai_versions": [

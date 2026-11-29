@@ -6,6 +6,9 @@ documentation site, plus download indexes for the editable DIY kits.
 See [installer downloads and the filename convention](installers/README.md) for
 the current Mac and Windows mainline 2.6.0.6780 installers and LTS downloads.
 
+An unpublished English draft for 2.6.1 is ready in the release feed for review.
+The current published downloads remain 2.6.0.
+
 The [release feed](misc/change-log.json) contains the Darty-Ai 2.6.0 release in
 English, German, Dutch, French, Spanish and Italian. It targets Illustrator
 2025 and later; Illustrator 2024 users should keep Darty-Ai 2.2.0.
