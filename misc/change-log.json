@@ -36,13 +36,85 @@
             "- **Consistent barcode generation**: The Barcode tool and worksheet rows use the same native renderer and caption settings. GS1 Code 128 uses the GS1 encoder.",
             "- **Useful overflow warnings**: Wait until a complete worksheet row has finished replacing, styling, and fitting text before reporting remaining overflow. Check live text before outlining so outlining cannot hide lost characters.",
             "- **Table artwork fitting**: Fit attachments to the visible edges of horizontal or vertical divider strokes when preview bounds are enabled. This keeps pointed artwork clear of rules without flattening its corners.",
-            "- **Safer table edits**: Rejected divider or merge edits preserve existing artwork and Redo history, including rotated tables.",
-            "- **Panel text editing**: Restore the native right-click menu for copying panel text and pasting into editable fields in Main and Tables.",
-            "- **Stable ruler controls**: Keep Global and Artboard together without shifting when selected. Shorten the HRT Offset help and constrain its tooltip width.",
-            "- **Localization**: Add translations for the new barcode caption controls and missing worksheet property labels in German, Dutch, French, Spanish, and Italian."
+            "- **Safer table edits**: Rejected divider or merge edits preserve existing artwork and Redo history, including rotated tables."
           ],
           "breakingChanges": [],
-          "notes": "English review draft. Mac and Windows installer preparation is on hold for review; download links and publication will follow qualification and review. Automatic caption defaults do not replace verification of the final printed barcode.",
+          "notes": "English review draft. Mac and Windows installers are being prepared; download links and publication will follow qualification and review. Automatic caption defaults do not replace verification of the final printed barcode.",
+          "type": "fix, improvement"
+        },
+        "de": {
+          "title": "Darty-Ai 2.6.1 — Barcode-Beschriftungen und zuverlässigeres Einpassen",
+          "changes": [
+            "- **Barcode-Beschriftungen**: Wenden Sie nach dem Einpassen formatspezifische Standardwerte für Schrift und Druckhöhe an. Bewahren Sie lesbare Buchstabenproportionen und halten Sie die Beschriftung von den Balken fern, wenn ein Platzhalter gedreht wird.",
+            "- **Italienischer Code 32**: Verwenden Sie das OCR-A-Beschriftungsprofil, zentrieren Sie die Ziffern unabhängig vom Präfix A oder richten Sie die erste Ziffer am Anfang der Balken aus, sodass A davor steht.",
+            "- **HRT-Versatz**: Verschieben Sie eine Beschriftung in Leserichtung des Barcodes mit Maßangaben wie 1mm oder -0.5mm. Der Tooltip erklärt die Richtung; EAN/UPC behält die standardmäßigen Ziffernpositionen bei.",
+            "- **Einheitliche Barcode-Erzeugung**: Das Barcode-Werkzeug und die Arbeitsblattzeilen verwenden denselben nativen Renderer und dieselben Beschriftungseinstellungen. GS1 Code 128 verwendet den GS1-Encoder.",
+            "- **Nützliche Überlaufwarnungen**: Melden Sie verbleibenden Textüberlauf erst, nachdem eine vollständige Arbeitsblattzeile das Ersetzen, Formatieren und Einpassen abgeschlossen hat. Prüfen Sie bearbeitbaren Text vor der Umwandlung in Pfade, damit diese keine verlorenen Zeichen verdeckt.",
+            "- **Tabellengrafiken einpassen**: Passen Sie angehängte Grafiken an die sichtbaren Kanten horizontaler oder vertikaler Trennlinien an, wenn Vorschaugrenzen aktiviert sind. So bleiben spitze Grafiken von den Linien frei, ohne ihre Ecken abzuflachen.",
+            "- **Sicherere Tabellenbearbeitung**: Abgelehnte Änderungen an Trennlinien oder Zellverbindungen bewahren vorhandene Grafiken und den Wiederholen-Verlauf, auch bei gedrehten Tabellen."
+          ],
+          "notes": "Englischer Entwurf zur Prüfung. Die Installationsprogramme für Mac und Windows werden vorbereitet; Download-Links und Veröffentlichung folgen nach Validierung und Prüfung. Automatische Beschriftungsvorgaben ersetzen nicht die Prüfung des endgültigen gedruckten Barcodes.",
+          "breakingChanges": [],
+          "type": "fix, improvement"
+        },
+        "nl": {
+          "title": "Darty-Ai 2.6.1 — Barcodebijschriften en betrouwbaarder passend maken",
+          "changes": [
+            "- **Barcodebijschriften**: Pas na het passend maken formaatspecifieke standaardwaarden toe voor lettertype en gedrukte hoogte. Behoud leesbare letterverhoudingen en houd bijschriften vrij van de balken wanneer een tijdelijke aanduiding wordt gedraaid.",
+            "- **Italiaanse Code 32**: Gebruik het OCR A-bijschriftprofiel, centreer de cijfers onafhankelijk van het voorvoegsel A of lijn het eerste cijfer uit met het begin van de balken, zodat A ervoor staat.",
+            "- **HRT-verschuiving**: Verplaats een bijschrift in de leesrichting van de barcode met maten zoals 1mm of -0.5mm. De tooltip legt de richting uit; EAN/UPC behoudt de standaardposities van de cijfers.",
+            "- **Consistente barcodegeneratie**: Het Barcode-gereedschap en werkbladrijen gebruiken dezelfde native renderer en bijschriftinstellingen. GS1 Code 128 gebruikt de GS1-encoder.",
+            "- **Nuttige overloopwaarschuwingen**: Meld resterende tekstoverloop pas nadat een volledige werkbladrij klaar is met het vervangen, opmaken en passend maken van tekst. Controleer bewerkbare tekst voordat deze naar contouren wordt omgezet, zodat ontbrekende tekens niet worden verborgen.",
+            "- **Tabelillustraties passend maken**: Pas gekoppelde illustraties aan de zichtbare randen van horizontale of verticale scheidingslijnen aan wanneer voorvertoningsgrenzen zijn ingeschakeld. Zo blijven puntige illustraties vrij van de lijnen zonder hun hoeken af te vlakken.",
+            "- **Veiliger tabellen bewerken**: Afgewezen wijzigingen aan scheidingslijnen of samengevoegde cellen behouden bestaande illustraties en de geschiedenis voor Opnieuw, ook bij gedraaide tabellen."
+          ],
+          "notes": "Engels concept ter beoordeling. De installatieprogramma’s voor Mac en Windows worden voorbereid; downloadlinks en publicatie volgen na validatie en beoordeling. Automatische bijschriftinstellingen vervangen geen controle van de definitieve gedrukte barcode.",
+          "breakingChanges": [],
+          "type": "fix, improvement"
+        },
+        "fr": {
+          "title": "Darty-Ai 2.6.1 — Légendes de codes-barres et ajustement plus fiable",
+          "changes": [
+            "- **Légendes de codes-barres** : Appliquez les valeurs par défaut de police et de hauteur imprimée propres au format après l’ajustement. Préservez des proportions de lettres lisibles et maintenez les légendes à l’écart des barres lorsqu’un emplacement réservé est pivoté.",
+            "- **Code 32 italien** : Utilisez le profil de légende OCR A, centrez les chiffres indépendamment du préfixe A ou alignez le premier chiffre sur le début des barres afin que le A se trouve avant celles-ci.",
+            "- **Décalage HRT** : Déplacez une légende dans le sens de lecture du code-barres avec des mesures telles que 1mm ou -0.5mm. L’infobulle explique le sens ; EAN/UPC conserve les positions standard des chiffres.",
+            "- **Génération cohérente des codes-barres** : L’outil Code-barres et les lignes de feuille de calcul utilisent le même moteur de rendu natif et les mêmes paramètres de légende. GS1 Code 128 utilise l’encodeur GS1.",
+            "- **Avertissements de débordement utiles** : Signalez le débordement restant seulement après qu’une ligne complète de la feuille de calcul a terminé le remplacement, la mise en forme et l’ajustement du texte. Vérifiez le texte modifiable avant sa vectorisation afin que celle-ci ne masque pas les caractères perdus.",
+            "- **Ajustement des illustrations de tableau** : Ajustez les illustrations associées aux bords visibles des traits de séparation horizontaux ou verticaux lorsque les limites d’aperçu sont activées. Les pointes restent ainsi à l’écart des traits sans aplatir leurs angles.",
+            "- **Modifications de tableaux plus sûres** : Les modifications refusées de séparateurs ou de fusions de cellules préservent les illustrations existantes et l’historique de rétablissement, y compris pour les tableaux pivotés."
+          ],
+          "notes": "Brouillon anglais pour révision. Les programmes d’installation pour Mac et Windows sont en préparation ; les liens de téléchargement et la publication suivront la validation et la révision. Les valeurs automatiques des légendes ne remplacent pas la vérification du code-barres imprimé final.",
+          "breakingChanges": [],
+          "type": "fix, improvement"
+        },
+        "es": {
+          "title": "Darty-Ai 2.6.1 — Textos de códigos de barras y ajuste más fiable",
+          "changes": [
+            "- **Textos de códigos de barras**: Aplique los valores predeterminados de fuente y altura impresa específicos del formato después del ajuste. Conserve proporciones de letras legibles y mantenga los textos separados de las barras cuando se gire un marcador de posición.",
+            "- **Code 32 italiano**: Use el perfil de texto OCR A, centre los dígitos independientemente del prefijo A o alinee el primer dígito con el inicio de las barras para que la A quede antes de ellas.",
+            "- **Desplazamiento HRT**: Desplace el texto en la dirección de lectura del código de barras con medidas como 1mm o -0.5mm. La ayuda emergente explica la dirección; EAN/UPC conserva las posiciones estándar de los dígitos.",
+            "- **Generación uniforme de códigos de barras**: La herramienta Código de barras y las filas de la hoja de cálculo usan el mismo motor de renderizado nativo y la misma configuración de texto. GS1 Code 128 usa el codificador GS1.",
+            "- **Avisos de desbordamiento útiles**: Notifique el desbordamiento restante solo cuando una fila completa de la hoja de cálculo haya terminado de reemplazar, dar formato y ajustar el texto. Compruebe el texto editable antes de convertirlo en contornos para evitar que la conversión oculte caracteres perdidos.",
+            "- **Ajuste de ilustraciones de tablas**: Ajuste las ilustraciones asociadas a los bordes visibles de los trazos divisores horizontales o verticales cuando estén activados los límites de previsualización. Esto mantiene las puntas separadas de las líneas sin aplanar sus esquinas.",
+            "- **Edición de tablas más segura**: Los cambios rechazados en divisores o combinaciones de celdas conservan las ilustraciones existentes y el historial de Rehacer, incluso en tablas giradas."
+          ],
+          "notes": "Borrador en inglés para revisión. Se están preparando los instaladores para Mac y Windows; los enlaces de descarga y la publicación seguirán a la validación y revisión. Los valores automáticos del texto no sustituyen la verificación del código de barras impreso final.",
+          "breakingChanges": [],
+          "type": "fix, improvement"
+        },
+        "it": {
+          "title": "Darty-Ai 2.6.1 — Testi dei codici a barre e adattamento più affidabile",
+          "changes": [
+            "- **Testi dei codici a barre**: Applica i valori predefiniti di carattere e altezza stampata specifici del formato dopo l’adattamento. Mantieni proporzioni leggibili delle lettere e tieni il testo separato dalle barre quando un segnaposto viene ruotato.",
+            "- **Code 32 italiano**: Usa il profilo di testo OCR A, centra le cifre indipendentemente dal prefisso A oppure allinea la prima cifra all’inizio delle barre, in modo che la A le preceda.",
+            "- **Spostamento HRT**: Sposta il testo nella direzione di lettura del codice a barre usando misure come 1mm o -0.5mm. Il suggerimento spiega la direzione; EAN/UPC mantiene le posizioni standard delle cifre.",
+            "- **Generazione coerente dei codici a barre**: Lo strumento Codice a barre e le righe del foglio di calcolo usano lo stesso motore di rendering nativo e le stesse impostazioni del testo. GS1 Code 128 usa il codificatore GS1.",
+            "- **Avvisi utili sul testo in eccesso**: Segnala il testo in eccesso rimasto solo dopo che un’intera riga del foglio di calcolo ha completato sostituzione, formattazione e adattamento. Controlla il testo modificabile prima di convertirlo in tracciati, affinché la conversione non nasconda caratteri persi.",
+            "- **Adattamento delle illustrazioni delle tabelle**: Adatta le illustrazioni associate ai bordi visibili dei tratti divisori orizzontali o verticali quando sono attivati i limiti di anteprima. In questo modo le punte restano separate dalle linee senza appiattirne gli angoli.",
+            "- **Modifiche alle tabelle più sicure**: Le modifiche rifiutate ai divisori o alle unioni di celle preservano le illustrazioni esistenti e la cronologia Ripristina, anche nelle tabelle ruotate."
+          ],
+          "notes": "Bozza inglese per la revisione. Gli installer per Mac e Windows sono in preparazione; i link per il download e la pubblicazione seguiranno la convalida e la revisione. I valori automatici del testo non sostituiscono la verifica del codice a barre stampato finale.",
+          "breakingChanges": [],
           "type": "fix, improvement"
         }
       }
