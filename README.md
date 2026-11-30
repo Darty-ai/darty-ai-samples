@@ -4,16 +4,12 @@ This repository contains Illustrator and Excel samples used by the Darty Ai
 documentation site, plus download indexes for the editable DIY kits.
 
 See [installer downloads and the filename convention](installers/README.md) for
-the current Mac and Windows mainline 2.6.0.6780 installers and LTS downloads.
+the current Mac and Windows mainline 2.6.1.6796 installers and LTS downloads.
 
-The reviewed 2.6.1 release notes are available in English, German, Dutch,
-French, Spanish, and Italian. The release remains unpublished while its
-Universal Mac and Windows installers are prepared and qualified.
-The current published downloads remain 2.6.0.
-
-The [release feed](misc/change-log.json) contains the Darty-Ai 2.6.0 release in
-English, German, Dutch, French, Spanish and Italian. It targets Illustrator
-2025 and later; Illustrator 2024 users should keep Darty-Ai 2.2.0.
+The [release feed](misc/change-log.json) contains the published Darty-Ai 2.6.1
+release notes in English, German, Dutch, French, Spanish, and Italian, with
+Universal Mac and Windows downloads. It targets Illustrator 2025 and later;
+Illustrator 2024 users should keep Darty-Ai 2.2.0.
 
 [Download the editable sample kits and review PDFs](site-downloads/editable-kits-2.5/README.md)
 and generate variations using Excel and Darty-Ai’s Preview traverser.

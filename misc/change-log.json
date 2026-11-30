@@ -4,10 +4,10 @@
   "downloads-page": "https://darty.ai/downloads/",
   "release-notes-page": "https://docs.darty.ai/release-notes/",
   "current-versions": {
-    "extension": "2.6.0",
+    "extension": "2.6.1",
     "go-server": "2.6.0",
     "zint": "2.16.0.9",
-    "cpp-plugin": "2.6.0.6780"
+    "cpp-plugin": "2.6.1.6796"
   },
   "version-history": [
     {
@@ -23,8 +23,8 @@
         30,
         31
       ],
-      "released": false,
-      "public": false,
+      "released": true,
+      "public": true,
       "important": false,
       "localizations": {
         "en": {
@@ -39,7 +39,7 @@
             "- **Safer table edits**: Rejected divider or merge edits preserve existing artwork and Redo history, including rotated tables."
           ],
           "breakingChanges": [],
-          "notes": "English review draft. Mac and Windows installers are being prepared; download links and publication will follow qualification and review. Automatic caption defaults do not replace verification of the final printed barcode.",
+          "notes": "Automatic caption defaults do not replace verification of the final printed barcode.",
           "type": "fix, improvement"
         },
         "de": {
@@ -53,7 +53,7 @@
             "- **Tabellengrafiken einpassen**: Passen Sie angehängte Grafiken an die sichtbaren Kanten horizontaler oder vertikaler Trennlinien an, wenn Vorschaugrenzen aktiviert sind. So bleiben spitze Grafiken von den Linien frei, ohne ihre Ecken abzuflachen.",
             "- **Sicherere Tabellenbearbeitung**: Abgelehnte Änderungen an Trennlinien oder Zellverbindungen bewahren vorhandene Grafiken und den Wiederholen-Verlauf, auch bei gedrehten Tabellen."
           ],
-          "notes": "Englischer Entwurf zur Prüfung. Die Installationsprogramme für Mac und Windows werden vorbereitet; Download-Links und Veröffentlichung folgen nach Validierung und Prüfung. Automatische Beschriftungsvorgaben ersetzen nicht die Prüfung des endgültigen gedruckten Barcodes.",
+          "notes": "Automatische Beschriftungsvorgaben ersetzen nicht die Prüfung des endgültigen gedruckten Barcodes.",
           "breakingChanges": [],
           "type": "fix, improvement"
         },
@@ -68,7 +68,7 @@
             "- **Tabelillustraties passend maken**: Pas gekoppelde illustraties aan de zichtbare randen van horizontale of verticale scheidingslijnen aan wanneer voorvertoningsgrenzen zijn ingeschakeld. Zo blijven puntige illustraties vrij van de lijnen zonder hun hoeken af te vlakken.",
             "- **Veiliger tabellen bewerken**: Afgewezen wijzigingen aan scheidingslijnen of samengevoegde cellen behouden bestaande illustraties en de geschiedenis voor Opnieuw, ook bij gedraaide tabellen."
           ],
-          "notes": "Engels concept ter beoordeling. De installatieprogramma’s voor Mac en Windows worden voorbereid; downloadlinks en publicatie volgen na validatie en beoordeling. Automatische bijschriftinstellingen vervangen geen controle van de definitieve gedrukte barcode.",
+          "notes": "Automatische bijschriftinstellingen vervangen geen controle van de definitieve gedrukte barcode.",
           "breakingChanges": [],
           "type": "fix, improvement"
         },
@@ -83,7 +83,7 @@
             "- **Ajustement des illustrations de tableau** : Ajustez les illustrations associées aux bords visibles des traits de séparation horizontaux ou verticaux lorsque les limites d’aperçu sont activées. Les pointes restent ainsi à l’écart des traits sans aplatir leurs angles.",
             "- **Modifications de tableaux plus sûres** : Les modifications refusées de séparateurs ou de fusions de cellules préservent les illustrations existantes et l’historique de rétablissement, y compris pour les tableaux pivotés."
           ],
-          "notes": "Brouillon anglais pour révision. Les programmes d’installation pour Mac et Windows sont en préparation ; les liens de téléchargement et la publication suivront la validation et la révision. Les valeurs automatiques des légendes ne remplacent pas la vérification du code-barres imprimé final.",
+          "notes": "Les valeurs automatiques des légendes ne remplacent pas la vérification du code-barres imprimé final.",
           "breakingChanges": [],
           "type": "fix, improvement"
         },
@@ -98,7 +98,7 @@
             "- **Ajuste de ilustraciones de tablas**: Ajuste las ilustraciones asociadas a los bordes visibles de los trazos divisores horizontales o verticales cuando estén activados los límites de previsualización. Esto mantiene las puntas separadas de las líneas sin aplanar sus esquinas.",
             "- **Edición de tablas más segura**: Los cambios rechazados en divisores o combinaciones de celdas conservan las ilustraciones existentes y el historial de Rehacer, incluso en tablas giradas."
           ],
-          "notes": "Borrador en inglés para revisión. Se están preparando los instaladores para Mac y Windows; los enlaces de descarga y la publicación seguirán a la validación y revisión. Los valores automáticos del texto no sustituyen la verificación del código de barras impreso final.",
+          "notes": "Los valores automáticos del texto no sustituyen la verificación del código de barras impreso final.",
           "breakingChanges": [],
           "type": "fix, improvement"
         },
@@ -113,10 +113,14 @@
             "- **Adattamento delle illustrazioni delle tabelle**: Adatta le illustrazioni associate ai bordi visibili dei tratti divisori orizzontali o verticali quando sono attivati i limiti di anteprima. In questo modo le punte restano separate dalle linee senza appiattirne gli angoli.",
             "- **Modifiche alle tabelle più sicure**: Le modifiche rifiutate ai divisori o alle unioni di celle preservano le illustrazioni esistenti e la cronologia Ripristina, anche nelle tabelle ruotate."
           ],
-          "notes": "Bozza inglese per la revisione. Gli installer per Mac e Windows sono in preparazione; i link per il download e la pubblicazione seguiranno la convalida e la revisione. I valori automatici del testo non sostituiscono la verifica del codice a barre stampato finale.",
+          "notes": "I valori automatici del testo non sostituiscono la verifica del codice a barre stampato finale.",
           "breakingChanges": [],
           "type": "fix, improvement"
         }
+      },
+      "download-links": {
+        "mac": "https://raw.githubusercontent.com/Darty-ai/darty-ai-samples/refs/heads/master/installers/Mac/Darty-Ai-2.6.1.6796-Mac.dmg",
+        "win": "https://raw.githubusercontent.com/Darty-ai/darty-ai-samples/refs/heads/master/installers/Windows/Darty-Ai-2.6.1.6796-Win.exe"
       }
     },
     {
