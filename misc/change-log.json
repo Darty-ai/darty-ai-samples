@@ -38,10 +38,11 @@
             "- **Table artwork fitting**: Fit attachments to the visible edges of horizontal or vertical divider strokes when preview bounds are enabled. This keeps pointed artwork clear of rules without flattening its corners.",
             "- **Safer table edits**: Rejected divider or merge edits preserve existing artwork and Redo history, including rotated tables.",
             "- **Panel text editing**: Restore the native right-click menu for copying panel text and pasting into editable fields in Main and Tables.",
+            "- **Stable ruler controls**: Keep Global and Artboard together without shifting when selected. Shorten the HRT Offset help and constrain its tooltip width.",
             "- **Localization**: Add translations for the new barcode caption controls and missing worksheet property labels in German, Dutch, French, Spanish, and Italian."
           ],
           "breakingChanges": [],
-          "notes": "English review draft. Mac and Windows installers are being prepared; download links and publication will follow qualification and review. Automatic caption defaults do not replace verification of the final printed barcode.",
+          "notes": "English review draft. Mac and Windows installer preparation is on hold for review; download links and publication will follow qualification and review. Automatic caption defaults do not replace verification of the final printed barcode.",
           "type": "fix, improvement"
         }
       }
