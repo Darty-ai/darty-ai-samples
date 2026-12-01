@@ -4,16 +4,28 @@
   "downloads-page": "https://darty.ai/downloads/",
   "release-notes-page": "https://docs.darty.ai/release-notes/",
   "current-versions": {
-    "extension": "2.6.1",
+    "extension": "2.6.2",
     "go-server": "2.6.0",
     "zint": "2.16.0.9",
-    "cpp-plugin": "2.6.1.6796"
+    "cpp-plugin": "2.6.2.6797"
   },
   "version-history": [
     {
       "version": "2.6.2",
-      "released": false,
-      "public": false,
+      "date": "2026-12-01",
+      "ai_versions": [
+        2025,
+        2026,
+        2027
+      ],
+      "ai_versions_numbers": [
+        29,
+        30,
+        31
+      ],
+      "released": true,
+      "public": true,
+      "important": false,
       "localizations": {
         "en": {
           "title": "Worksheet warnings and file paths",
@@ -75,6 +87,10 @@
           ],
           "breakingChanges": []
         }
+      },
+      "download-links": {
+        "mac": "https://raw.githubusercontent.com/Darty-ai/darty-ai-samples/refs/heads/master/installers/Mac/Darty-Ai-2.6.2.6797-Mac.dmg",
+        "win": "https://raw.githubusercontent.com/Darty-ai/darty-ai-samples/refs/heads/master/installers/Windows/Darty-Ai-2.6.2.6797-Win.exe"
       }
     },
     {

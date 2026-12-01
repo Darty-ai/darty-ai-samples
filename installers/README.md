@@ -1,8 +1,8 @@
 # Installer downloads
 
-The current mainline installers are **Darty-Ai 2.6.1.6796**, for Illustrator
-2025 and later: [Universal Mac](Mac/Darty-Ai-2.6.1.6796-Mac.dmg) and
-[Windows](Windows/Darty-Ai-2.6.1.6796-Win.exe). Close Illustrator before upgrading.
+The current mainline installers are **Darty-Ai 2.6.2.6797**, for Illustrator
+2025 and later: [Universal Mac](Mac/Darty-Ai-2.6.2.6797-Mac.dmg) and
+[Windows](Windows/Darty-Ai-2.6.2.6797-Win.exe). Close Illustrator before upgrading.
 The complete previous CEP folder is replaced; settings and licensing are retained.
 
 The Windows installer is timestamp-signed by Darty Ai Corp and includes signed
@@ -53,7 +53,7 @@ Historical downloaded EXE/DMG files are not removed by uninstalling the product.
 
 Help compares CEP release metadata and follows explicit platform URLs in
 `misc/change-log.json`; uploading a file alone does not announce an update.
-The feed advertises mainline 2.6.1 with native build 6796. Illustrator 2024
+The feed advertises mainline 2.6.2 with native build 6797. Illustrator 2024
 continues to use the separate 2.2.0 LTS release.
 
 [Windows export, upgrade and uninstall instructions](https://github.com/dartyai/p-tests/blob/long-term-support/installer-notes/WINDOWS_INSTALLER_NAMING_HANDOFF_20260922.md).
