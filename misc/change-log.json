@@ -11,6 +11,73 @@
   },
   "version-history": [
     {
+      "version": "2.6.2",
+      "released": false,
+      "public": false,
+      "localizations": {
+        "en": {
+          "title": "Worksheet warnings and file paths",
+          "changes": [
+            "- When Preview opens a template or you switch documents, missing-tag warnings update for the whole sheet. Ordinary edits check visible columns.",
+            "- Template cells show file icons and details on hover, including for single-page PDF templates. Missing-file warning icons are smaller.",
+            "- Add a path or filePath to Data or Comment to preview and locate a reference file without processing it.",
+            "- Drop files or folders into the Paths tool and choose a custom base folder to generate relative paths."
+          ],
+          "breakingChanges": []
+        },
+        "de": {
+          "title": "Tabellenwarnungen und Dateipfade",
+          "changes": [
+            "- Wenn die Vorschau eine Vorlage öffnet oder Sie das Dokument wechseln, werden Warnungen zu fehlenden Tags im gesamten Blatt aktualisiert. Bei normalen Änderungen werden die sichtbaren Spalten geprüft.",
+            "- Vorlagenzellen zeigen Dateisymbole und beim Überfahren mit der Maus Dateidetails an, auch für einseitige PDF-Vorlagen. Warnsymbole für fehlende Dateien sind kleiner.",
+            "- Mit path oder filePath in Data oder Comment können Sie eine Referenzdatei in der Vorschau ansehen und im Dateisystem finden, ohne sie zu verarbeiten.",
+            "- Ziehen Sie Dateien oder Ordner in das Pfadwerkzeug und wählen Sie einen eigenen Basisordner für relative Pfade."
+          ],
+          "breakingChanges": []
+        },
+        "nl": {
+          "title": "Werkbladwaarschuwingen en bestandspaden",
+          "changes": [
+            "- Wanneer Voorbeeld een sjabloon opent of u van document wisselt, worden waarschuwingen voor ontbrekende tags op het hele werkblad bijgewerkt. Bij gewone bewerkingen worden de zichtbare kolommen gecontroleerd.",
+            "- Sjablooncellen tonen bestandspictogrammen en bestandsdetails bij aanwijzen, ook voor PDF-sjablonen van één pagina. De waarschuwingspictogrammen voor ontbrekende bestanden zijn kleiner.",
+            "- Voeg path of filePath toe aan Data of Comment om een referentiebestand te bekijken en terug te vinden zonder het te verwerken.",
+            "- Sleep bestanden of mappen naar het padenhulpmiddel en kies een eigen basismap om relatieve paden te maken."
+          ],
+          "breakingChanges": []
+        },
+        "fr": {
+          "title": "Avertissements de la feuille et chemins de fichiers",
+          "changes": [
+            "- Quand l’aperçu ouvre un modèle ou que vous changez de document, les avertissements de balises manquantes sont actualisés pour toute la feuille. Lors des modifications courantes, seules les colonnes visibles sont vérifiées.",
+            "- Les cellules de modèle affichent une icône de fichier et ses détails au survol, y compris pour les modèles PDF d’une page. Les icônes de fichiers manquants sont plus petites.",
+            "- Ajoutez path ou filePath à Data ou Comment pour prévisualiser et localiser un fichier de référence sans le traiter.",
+            "- Faites glisser des fichiers ou des dossiers dans l’outil de chemins et choisissez un dossier de base personnalisé pour générer des chemins relatifs."
+          ],
+          "breakingChanges": []
+        },
+        "es": {
+          "title": "Avisos de la hoja y rutas de archivos",
+          "changes": [
+            "- Cuando la vista previa abre una plantilla o cambia de documento, los avisos de etiquetas ausentes se actualizan en toda la hoja. Durante las ediciones habituales se comprueban las columnas visibles.",
+            "- Las celdas de plantilla muestran el icono del archivo y sus detalles al pasar el puntero, incluso para plantillas PDF de una página. Los iconos de aviso de archivos ausentes son más pequeños.",
+            "- Añada path o filePath a Data o Comment para previsualizar y localizar un archivo de referencia sin procesarlo.",
+            "- Arrastre archivos o carpetas a la herramienta de rutas y elija una carpeta base personalizada para generar rutas relativas."
+          ],
+          "breakingChanges": []
+        },
+        "it": {
+          "title": "Avvisi del foglio e percorsi dei file",
+          "changes": [
+            "- Quando l’anteprima apre un modello o si cambia documento, gli avvisi sui tag mancanti si aggiornano per tutto il foglio. Durante le normali modifiche vengono controllate le colonne visibili.",
+            "- Le celle dei modelli mostrano l’icona del file e i dettagli al passaggio del puntatore, anche per i modelli PDF di una pagina. Le icone di avviso per i file mancanti sono più piccole.",
+            "- Aggiungere path o filePath a Data o Comment per visualizzare in anteprima e individuare un file di riferimento senza elaborarlo.",
+            "- Trascinare file o cartelle nello strumento dei percorsi e scegliere una cartella di base personalizzata per generare percorsi relativi."
+          ],
+          "breakingChanges": []
+        }
+      }
+    },
+    {
       "version": "2.6.1",
       "date": "2026-11-30",
       "ai_versions": [
