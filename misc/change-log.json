@@ -4,12 +4,113 @@
   "downloads-page": "https://darty.ai/downloads/",
   "release-notes-page": "https://docs.darty.ai/release-notes/",
   "current-versions": {
-    "extension": "2.6.2",
+    "extension": "2.7.0",
     "go-server": "2.6.0",
     "zint": "2.16.0.9",
-    "cpp-plugin": "2.6.2.6797"
+    "cpp-plugin": "2.7.0.6802"
   },
   "version-history": [
+    {
+      "version": "2.7.0",
+      "date": "2026-12-03",
+      "ai_versions": [
+        2025,
+        2026,
+        2027
+      ],
+      "ai_versions_numbers": [
+        29,
+        30,
+        31
+      ],
+      "released": true,
+      "public": true,
+      "important": false,
+      "localizations": {
+        "en": {
+          "title": "Decimal separators and worksheet preferences",
+          "changes": [
+            "- Set **Decimal Separator** in **Settings → Language**, choose **Period**, **Comma**, or **System default**. Text-only choices format numeric text while keeping period decimals for measurements, colors, and functions.",
+            "- Use the worksheet **Preference** method to override the decimal separator, export filename prefix and number padding, default server folder, custom variables, missing-property handling, Envelope Edit Contents, and default ruler. Add custom variables as key and value pairs in Sheet Builder. For example, define an `edition` variable and use `{{EDITION}}` in file paths and export templates.",
+            "- The **Text** method uses one `decimalSeparator` property. Use `comma` or `,` for comma decimals and `period` or `.` for period decimals in both Find and Replace. Turn on **Set Find and Replace separately** in Sheet Builder to use a setting such as `{find: period, replace: comma}`.",
+            "- **Barcode** can format numeric Data values. **Tables** can format decimals in cell text, including imported prices, and parse measurements with the chosen separator. Change the Tables setting in **Source**.",
+            "- When using comma decimals in a list of numbers or function arguments, separate the values with semicolons. For example, `rgb(200,5; 200,1; 100,5)`.",
+            "- New **`path` and `url` properties** allow you to open website, email, phone, SMS, file, and folder links from **Data** and **Comment** cells. File and folder links can use worksheet path variables. Add a custom path variable directly from **Tools → Paths**.",
+            "- Skipped methods no longer report errors for values they do not use."
+          ],
+          "breakingChanges": []
+        },
+        "de": {
+          "title": "Dezimaltrennzeichen und Arbeitsblatteinstellungen",
+          "changes": [
+            "- Wählen Sie unter **Einstellungen → Sprache** beim **Dezimaltrennzeichen** zwischen **Punkt**, **Komma** und **Systemstandard**. Die Optionen für Text formatieren Zahlen in Textfeldern. Maße, Farben und Funktionen verwenden weiterhin den Dezimalpunkt.",
+            "- Mit der Arbeitsblattmethode **Preference** können Sie das Dezimaltrennzeichen, das Präfix und die Nummernauffüllung für Exportdateinamen, den Standard-Serverordner, benutzerdefinierte Variablen, den Umgang mit fehlenden Eigenschaften, die Bearbeitung von Hülleninhalten und das Standardlineal überschreiben. Im Sheet Builder fügen Sie benutzerdefinierte Variablen als Schlüssel-Wert-Paare hinzu. Definieren Sie beispielsweise die Variable `edition` und verwenden Sie `{{EDITION}}` in Dateipfaden und Exportvorlagen.",
+            "- Die Methode **Text** verwendet die Eigenschaft `decimalSeparator`. Mit `comma` oder `,` verwenden Sie beim Suchen und Ersetzen ein Dezimalkomma, mit `period` oder `.` einen Dezimalpunkt. Aktivieren Sie im Sheet Builder **Suchen und Ersetzen getrennt einstellen**, um beispielsweise `{find: period, replace: comma}` zu verwenden.",
+            "- **Barcode** kann Zahlen im Datenfeld formatieren. **Tables** kann Dezimalzahlen im Zelltext formatieren, etwa importierte Preise, und Maße mit dem gewählten Trennzeichen verarbeiten. Die Einstellung für Tables finden Sie unter **Quelle**.",
+            "- Wenn Sie in Zahlenlisten oder Funktionsargumenten ein Dezimalkomma verwenden, trennen Sie die Werte durch Semikolons. Beispiel: `rgb(200,5; 200,1; 100,5)`.",
+            "- Mit den neuen **Eigenschaften `path` und `url`** können Sie aus **Data**- und **Comment**-Zellen Websites, E-Mail-, Telefon- und SMS-Links sowie Dateien und Ordner öffnen. Datei- und Ordnerlinks können Pfadvariablen aus dem Arbeitsblatt verwenden. Unter **Werkzeuge → Pfade** können Sie direkt eine benutzerdefinierte Pfadvariable hinzufügen.",
+            "- Übersprungene Methoden melden keine Fehler mehr für Werte, die sie nicht verwenden."
+          ],
+          "breakingChanges": []
+        },
+        "nl": {
+          "title": "Decimaaltekens en werkbladvoorkeuren",
+          "changes": [
+            "- Kies bij **Instellingen → Taal** voor **Punt**, **Komma** of **Systeemstandaard** als **Decimaalteken**. De opties voor alleen tekst passen de notatie van getallen in tekst aan. Maten, kleuren en functies blijven een decimale punt gebruiken.",
+            "- Met de werkbladmethode **Preference** kunt u het decimaalteken, het voorvoegsel en de voorloopnullen van exportbestandsnamen, de standaardservermap, aangepaste variabelen, de afhandeling van ontbrekende eigenschappen, het bewerken van envelopinhoud en de standaardliniaal overschrijven. Voeg in Sheet Builder aangepaste variabelen toe als sleutel-waardeparen. Definieer bijvoorbeeld een variabele `edition` en gebruik `{{EDITION}}` in bestandspaden en exportsjablonen.",
+            "- De methode **Text** gebruikt één eigenschap, `decimalSeparator`. Gebruik `comma` of `,` voor een decimale komma en `period` of `.` voor een decimale punt bij zowel zoeken als vervangen. Schakel in Sheet Builder **Zoeken en vervangen apart instellen** in om bijvoorbeeld `{find: period, replace: comma}` te gebruiken.",
+            "- **Barcode** kan getallen in het gegevensveld opmaken. **Tables** kan decimalen in celtekst opmaken, bijvoorbeeld bij geïmporteerde prijzen, en maten met het gekozen scheidingsteken verwerken. Wijzig de instelling voor Tables onder **Bron**.",
+            "- Gebruikt u decimale komma’s in een lijst met getallen of functieargumenten, scheid de waarden dan met puntkomma’s. Bijvoorbeeld `rgb(200,5; 200,1; 100,5)`.",
+            "- Met de nieuwe **eigenschappen `path` en `url`** kunt u vanuit **Data**- en **Comment**-cellen websites, e-mail-, telefoon- en sms-links en bestanden en mappen openen. Links naar bestanden en mappen kunnen padvariabelen uit het werkblad gebruiken. Voeg rechtstreeks via **Gereedschappen → Paden** een aangepaste padvariabele toe.",
+            "- Overgeslagen methoden melden geen fouten meer voor waarden die ze niet gebruiken."
+          ],
+          "breakingChanges": []
+        },
+        "fr": {
+          "title": "Séparateurs décimaux et préférences de feuille",
+          "changes": [
+            "- Sous **Réglages → Langue**, choisissez **Point**, **Virgule** ou **Réglage système** comme **Séparateur décimal**. Les options réservées au texte modifient le format des nombres dans le texte. Les mesures, les couleurs et les fonctions continuent d’utiliser le point décimal.",
+            "- La méthode **Preference** permet de définir pour la feuille le séparateur décimal, le préfixe et les zéros de remplissage des noms de fichiers exportés, le dossier serveur par défaut, les variables personnalisées, le traitement des propriétés manquantes, la modification du contenu des enveloppes et la règle par défaut. Dans Sheet Builder, ajoutez les variables personnalisées sous forme de paires clé-valeur. Par exemple, définissez une variable `edition` et utilisez `{{EDITION}}` dans les chemins de fichiers et les modèles d’exportation.",
+            "- La méthode **Text** utilise une seule propriété, `decimalSeparator`. Utilisez `comma` ou `,` pour la virgule décimale, et `period` ou `.` pour le point décimal, dans la recherche comme dans le remplacement. Activez **Régler la recherche et le remplacement séparément** dans Sheet Builder pour utiliser, par exemple, `{find: period, replace: comma}`.",
+            "- **Barcode** peut mettre en forme les nombres du champ de données. **Tables** peut mettre en forme les décimales dans le texte des cellules, notamment les prix importés, et interpréter les mesures avec le séparateur choisi. Modifiez ce réglage de Tables dans **Source**.",
+            "- Si vous utilisez la virgule décimale dans une liste de nombres ou d’arguments de fonction, séparez les valeurs par des points-virgules. Par exemple, `rgb(200,5; 200,1; 100,5)`.",
+            "- Les nouvelles **propriétés `path` et `url`** permettent d’ouvrir des sites web, des liens de courriel, de téléphone et de SMS, ainsi que des fichiers et dossiers depuis les cellules **Data** et **Comment**. Les liens vers des fichiers et dossiers peuvent utiliser les variables de chemin de la feuille. Ajoutez une variable de chemin personnalisée directement depuis **Outils → Chemins**.",
+            "- Les méthodes ignorées ne signalent plus d’erreur pour les valeurs qu’elles n’utilisent pas."
+          ],
+          "breakingChanges": []
+        },
+        "es": {
+          "title": "Separadores decimales y preferencias de la hoja",
+          "changes": [
+            "- En **Ajustes → Idioma**, elija **Punto**, **Coma** o **Valor del sistema** como **Separador decimal**. Las opciones de solo texto dan formato a los números en el texto. Las medidas, los colores y las funciones siguen usando el punto decimal.",
+            "- Use el método **Preference** para definir en la hoja el separador decimal, el prefijo y los ceros de relleno de los nombres de archivo de exportación, la carpeta del servidor predeterminada, las variables personalizadas, el tratamiento de propiedades ausentes, la edición del contenido de envolventes y la regla predeterminada. En Sheet Builder, añada variables personalizadas como pares de clave y valor. Por ejemplo, defina la variable `edition` y use `{{EDITION}}` en rutas de archivo y plantillas de exportación.",
+            "- El método **Text** usa una sola propiedad, `decimalSeparator`. Use `comma` o `,` para la coma decimal y `period` o `.` para el punto decimal, tanto en la búsqueda como en el reemplazo. Active **Configurar Buscar y Reemplazar por separado** en Sheet Builder para usar, por ejemplo, `{find: period, replace: comma}`.",
+            "- **Barcode** puede dar formato a los números del campo de datos. **Tables** puede dar formato a los decimales del texto de las celdas, incluidos los precios importados, e interpretar medidas con el separador elegido. Cambie este ajuste de Tables en **Origen**.",
+            "- Si usa comas decimales en una lista de números o argumentos de función, separe los valores con puntos y coma. Por ejemplo, `rgb(200,5; 200,1; 100,5)`.",
+            "- Las nuevas **propiedades `path` y `url`** permiten abrir sitios web, enlaces de correo electrónico, teléfono y SMS, así como archivos y carpetas desde las celdas **Data** y **Comment**. Los enlaces a archivos y carpetas pueden usar las variables de ruta de la hoja. Añada una variable de ruta personalizada directamente desde **Herramientas → Rutas**.",
+            "- Los métodos omitidos ya no informan de errores en valores que no utilizan."
+          ],
+          "breakingChanges": []
+        },
+        "it": {
+          "title": "Separatori decimali e preferenze del foglio di lavoro",
+          "changes": [
+            "- In **Impostazioni → Lingua**, scegli **Punto**, **Virgola** o **Impostazione di sistema** come **Separatore decimale**. Le opzioni per il solo testo formattano i numeri nel testo. Misure, colori e funzioni continuano a usare il punto decimale.",
+            "- Usa il metodo **Preference** per impostare nel foglio il separatore decimale, il prefisso e il riempimento numerico dei nomi dei file esportati, la cartella del server predefinita, le variabili personalizzate, la gestione delle proprietà mancanti, la modifica del contenuto degli involucri e il righello predefinito. In Sheet Builder, aggiungi le variabili personalizzate come coppie chiave-valore. Ad esempio, definisci una variabile `edition` e usa `{{EDITION}}` nei percorsi dei file e nei modelli di esportazione.",
+            "- Il metodo **Text** usa una sola proprietà, `decimalSeparator`. Usa `comma` o `,` per la virgola decimale e `period` o `.` per il punto decimale sia nella ricerca sia nella sostituzione. Attiva **Imposta separatamente Trova e Sostituisci** in Sheet Builder per usare, ad esempio, `{find: period, replace: comma}`.",
+            "- **Barcode** può formattare i numeri nel campo dei dati. **Tables** può formattare i decimali nel testo delle celle, compresi i prezzi importati, e interpretare le misure con il separatore scelto. Modifica questa impostazione di Tables in **Origine**.",
+            "- Se usi la virgola decimale in un elenco di numeri o argomenti di una funzione, separa i valori con un punto e virgola. Ad esempio, `rgb(200,5; 200,1; 100,5)`.",
+            "- Le nuove **proprietà `path` e `url`** consentono di aprire siti web, collegamenti a email, telefono e SMS, file e cartelle dalle celle **Data** e **Comment**. I collegamenti a file e cartelle possono usare le variabili di percorso del foglio. Aggiungi una variabile di percorso personalizzata direttamente da **Strumenti → Percorsi**.",
+            "- I metodi saltati non segnalano più errori per i valori che non utilizzano."
+          ],
+          "breakingChanges": []
+        }
+      },
+      "download-links": {
+        "mac": "https://raw.githubusercontent.com/Darty-ai/darty-ai-samples/refs/heads/master/installers/Mac/Darty-Ai-2.7.0.6802-Mac.dmg",
+        "win": "https://raw.githubusercontent.com/Darty-ai/darty-ai-samples/refs/heads/master/installers/Windows/Darty-Ai-2.7.0.6802-Win.exe"
+      }
+    },
     {
       "version": "2.6.2",
       "date": "2026-12-01",

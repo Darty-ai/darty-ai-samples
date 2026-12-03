@@ -1,12 +1,12 @@
 # Mac installers
 
-Current mainline: [Darty-Ai 2.6.2.6797](Darty-Ai-2.6.2.6797-Mac.dmg), Universal
+Current mainline: [Darty-Ai 2.7.0.6802](Darty-Ai-2.7.0.6802-Mac.dmg), Universal
 Intel/Apple Silicon, signed, notarized and stapled. It contains native
-**2.6.2.6797** and Adobe-signed production CEP **2.6.2**, including Main and Tables.
+**2.7.0.6802** and Adobe-signed production CEP **2.7.0**, including Main and Tables.
 Requires macOS **12** or later and Illustrator **2025 / 29.0** or later.
 The in-place upgrade replaces the complete old CEP folder and preserves settings
 and licensing. Close Illustrator before installing, then restart and confirm
-Help shows **2.6.2 - 6797**.
+Help shows **2.7.0 - 6802**.
 
 The installer restricts volume discovery to the startup volume and retains the
 configured external plug-ins folder.
